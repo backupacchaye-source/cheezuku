@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#fff5df" />
+  <meta name="description" content="Cheezuku — your new favorite cheesy snack! Chikuwa cheese crispy, gurih, dan cheesy." />
+  <title>Cheezuku — Your New Favorite Cheesy Snack!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="announcement">🧀 YOUR NEW FAVORITE CHEESY SNACK! <span>FRESHLY MADE WITH LOVE</span></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Cheezuku home"><img src="assets/cheezuku-logo.jpg" alt="Logo Cheezuku"></a>
+    <nav><a href="#home">Home</a><a href="#menu">Our Menu</a><a href="#about">About Us</a></nav>
+    <button class="cart-button" id="openCart" aria-label="Buka keranjang">Cart <span id="cartCount">0</span> <span class="bag">▢</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="sun">✳</span> CHEESY • CRISPY • HAPPY</p>
+        <h1>A little bite,<br><em>a lot of</em> <span>cheese!</span></h1>
+        <p class="hero-desc">Kenalan yuk sama camilan chikuwa cheese yang renyah di luar, cheesy di dalam. Teman ngemil paling seru buat nemenin harimu!</p>
+        <div class="hero-actions"><a class="primary-button" href="#menu">Explore the menu <b>↗</b></a><span class="mini-note">Made to make you smile ♡</span></div>
+        <div class="hero-stamp">EST.<br><strong>2026</strong></div>
+      </div>
+      <div class="hero-art">
+        <div class="burst">CHEESE<br>LOVER<br>CLUB!</div>
+        <div class="photo-frame"><img src="assets/chikuwa-cheese.jpg" alt="Chikuwa cheese crispy Cheezuku"></div>
+        <div class="sticker sticker-one">SO<br>YUMMY!</div><div class="sticker sticker-two">4 PCS<br>10K</div>
+        <span class="spark spark-a">✦</span><span class="spark spark-b">✳</span>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Tagline"><div>CRUNCHY OUTSIDE ✳ CHEESY INSIDE ✳ GOOD MOOD GUARANTEED ✳ CRUNCHY OUTSIDE ✳ CHEESY INSIDE ✳&nbsp;</div></section>
+
+    <section class="menu-section section-wrap" id="menu">
+      <div class="section-heading"><div><p class="eyebrow">THE GOOD STUFF</p><h2>Pick your <span>happiness.</span></h2></div><p>Simple menu, serious cheesy goodness.</p></div>
+      <article class="product-card">
+        <div class="product-image"><span class="product-tag">BEST SELLER ✦</span><img src="assets/chikuwa-cheese.jpg" alt="Paket Chikuwa Cheese 4 pcs"></div>
+        <div class="product-info"><p class="product-kicker">CHEEZUKU ORIGINAL</p><h3>Chikuwa Cheese</h3><p class="product-desc">Chikuwa pilihan dengan balutan crispy yang gurih. Makin nikmat disantap dengan saus favorit!</p><div class="product-perks"><span>✳ 4 pieces</span><span>✳ Free sauce</span><span>✳ Crispy & cheesy</span></div><div class="product-bottom"><div><strong>Rp10.000</strong><small>/ 1 box · isi 4 pcs</small></div><button class="add-button" id="addProduct">Add to cart <span>＋</span></button></div></div>
+      </article>
+      <p class="menu-footnote">Psst… freshly prepared for every order. Jangan lupa ajak teman ngemilmu! ♡</p>
+    </section>
+
+    <section class="about-section" id="about"><div class="about-inner"><div class="about-doodle">♡</div><p class="eyebrow">A LITTLE INTRODUCTION</p><h2>Good snacks.<br><span>Better days.</span></h2><p>Cheezuku hadir buat bikin waktu ngemil jadi lebih menyenangkan. Kami percaya camilan enak nggak harus ribet — cukup crispy, cheesy, dan bikin pengen lagi!</p><a href="#menu" class="text-link">Find your cheesy fix ↗</a></div><div class="about-side"><div class="round-seal">CHEEZY<br>HAPPY<br>EVERYDAY</div><p>YOUR NEW<br>FAVORITE<br>CHEESY SNACK!</p></div></section>
+  </main>
+
+  <footer><a href="#home" class="footer-brand">CHEEZUKU<span>®</span></a><p>Made with ♡ for snack time.</p><a href="https://instagram.com/chee.zuku" target="_blank" rel="noreferrer">@CHEE.ZUKU ↗</a><small>© 2026 CHEEZUKU. ALL BITES RESERVED.</small></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Keranjang belanja" aria-hidden="true">
+    <div class="drawer-head"><div><p class="eyebrow">YOUR SNACK BOX</p><h2>Your cart <span>♡</span></h2></div><button id="closeCart" class="close-button" aria-label="Tutup">×</button></div>
+    <div id="cartItems" class="cart-items"><div class="empty-cart">Your cart is waiting for cheesy goodness 🧀</div></div>
+    <div class="drawer-bottom"><div class="total-line"><span>Subtotal</span><strong id="subtotal">Rp0</strong></div><p class="free-note">Free sauce included in every box ✳</p><button class="checkout-button" id="checkout">Checkout via WhatsApp ↗</button><small>Pesanan akan dikirim ke WhatsApp admin untuk konfirmasi.</small></div>
+  </aside>
+
+  <div class="checkout-modal" id="checkoutModal" aria-hidden="true"><div class="modal-card"><button class="close-button modal-close" id="closeModal">×</button><p class="eyebrow">ALMOST THERE!</p><h2>One more thing <span>♡</span></h2><label for="customerName">Nama kamu</label><input id="customerName" placeholder="Nama pemesan" autocomplete="name"><label for="customerNote">Catatan pesanan <small>(opsional)</small></label><textarea id="customerNote" placeholder="Alamat / detail pesanan / catatan lainnya"></textarea><button id="sendOrder" class="checkout-button">Send order to WhatsApp ↗</button><p class="modal-hint">Admin akan membantu konfirmasi detail pesanan dan pengiriman.</p></div></div>
+  <script src="script.js"></script>
+</body>
+</html>
