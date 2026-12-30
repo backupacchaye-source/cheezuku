@@ -1,6 +1,6 @@
 // GANTI nomor ini dengan nomor WhatsApp admin, gunakan format internasional tanpa tanda +.
 // Contoh Indonesia: 6281234567890
-const ADMIN_WHATSAPP = "6281234567890";
+const ADMIN_WHATSAPP = "6289652256228";
 const PRODUCT = { id: "chikuwa", name: "Chikuwa Cheese", price: 10000, detail: "1 box · isi 4 pcs" };
 let quantity = 0;
 const $ = (id) => document.getElementById(id);
@@ -23,6 +23,6 @@ $("sendOrder").onclick=()=>{
   if(ADMIN_WHATSAPP==="6281234567890"){alert("Sebelum menerima pesanan, admin perlu mengganti nomor WhatsApp contoh di file script.js dengan nomor WhatsApp bisnis Cheezuku.");return}
   const total=quantity*PRODUCT.price;
   const message=`Halo Cheezuku! Aku mau pesan ya 🧀\n\nNama: ${name}\nPesanan: ${PRODUCT.name}\nJumlah: ${quantity} box (${quantity*4} pcs)\nHarga: ${rupiah(PRODUCT.price)} x ${quantity}\nTotal: ${rupiah(total)}\nSaus: Gratis\nCatatan/alamat: ${note||"-"}\n\nMohon konfirmasi pesananku. Terima kasih!`;
-  window.open(`https://wa.me/${ADMIN_WHATSAPP}?text=${encodeURIComponent(message)}`,"_blank","noopener");
+  window.open(`https://wa.me/${ADMIN_WHATSAPP}?text=${encodeURIComponent(message)}`, "_blank", "noopener");1
 };
 renderCart();
