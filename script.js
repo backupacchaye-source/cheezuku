@@ -8,7 +8,7 @@ const rupiah = (n) => new Intl.NumberFormat("id-ID", { style: "currency", curren
 function renderCart(){
   $("cartCount").textContent = quantity;
   $("subtotal").textContent = rupiah(quantity * PRODUCT.price);
-  $("cartItems").innerHTML = quantity ? `<div class="cart-row"><img class="cart-thumb" src="assets/chikuwa-cheese.jpg" alt=""><div class="cart-product"><strong>${PRODUCT.name}</strong><small>${PRODUCT.detail}<br>${rupiah(PRODUCT.price)} / box</small></div><div class="quantity"><button aria-label="Kurangi" id="minus">−</button><b>${quantity}</b><button aria-label="Tambah" id="plus">+</button></div></div>` : `<div class="empty-cart">Your cart is waiting for cheesy goodness 🧀</div>`;
+  $("cartItems").innerHTML = quantity ? `<div class="cart-row"><img class="cart-thumb" src="chikuwa-cheese.jpg" alt=""><div class="cart-product"><strong>${PRODUCT.name}</strong><small>${PRODUCT.detail}<br>${rupiah(PRODUCT.price)} / box</small></div><div class="quantity"><button aria-label="Kurangi" id="minus">−</button><b>${quantity}</b><button aria-label="Tambah" id="plus">+</button></div></div>` : `<div class="empty-cart">Your cart is waiting for cheesy goodness 🧀</div>`;
   if(quantity){$("minus").onclick=()=>{quantity=Math.max(0,quantity-1);renderCart()};$("plus").onclick=()=>{quantity++;renderCart()}}
 }
 function showCart(){ $("overlay").classList.add("show");$("cartDrawer").classList.add("show");$("cartDrawer").setAttribute("aria-hidden","false"); }
